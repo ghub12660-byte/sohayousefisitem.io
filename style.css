@@ -1,0 +1,113 @@
+body {
+    background-color: #F7F1E8;
+    font-family: Tahoma;
+    margin: 0;
+    direction: rtl;
+}
+
+header {
+    background-color: #6B4934;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 40px;
+    margin: 5px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+nav {
+    background-color: #D8C2A5;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #493426;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 17px;
+}
+
+main {
+    text-align: center;
+    padding: 40px;
+    color: #493426;
+}
+
+main h2 {
+    font-size: 26px;
+}
+
+main p {
+    font-size: 17px;
+    line-height: 2;
+}
+
+footer {
+    background-color: #6B4934;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+main img {
+    width: 80%;
+    height: 350px;
+}
+
+form {
+    background-color: white;
+    width: 350px;
+    margin: 30px auto;
+    padding: 25px;
+    border: 1px solid #D8C2A5;
+    text-align: right;
+}
+
+form label {
+    color: #6B4934;
+    font-size: 16px;
+}
+
+form input[type="text"],
+form input[type="password"] {
+    width: 95%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #D8C2A5;
+}
+
+form input[type="submit"] {
+    background-color: #6B4934;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    font-size: 16px;
+}
+
+.product {
+    display: inline-block;
+    background-color: white;
+    width: 25%;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid #D8C2A5;
+    vertical-align: top;
+}
+
+.product img {
+    width: 100%;
+    height: 150px;
+}
+
+.guide img {
+    width: 250px;
+    height: 180px;
+}
